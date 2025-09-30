@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кнопка со звуком</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    button {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: none;
+      background: url('https://files.catbox.moe/oon3wg.jpg') center/cover no-repeat;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <button onclick="document.getElementById('sound').play()"></button>
+  <audio id="sound" src="https://drive.google.com/uc?export=download&id=1JH9_ECsaPpRNaFBeSQgVLdVCSQ1SaLdQ"></audio>
+</body>
+</html>
